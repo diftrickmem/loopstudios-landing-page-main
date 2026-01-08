@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Loopstudios landing page</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <script defer src="./Scripts/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <div class="nav__toggle" id="menu-toggle">
+          <img class="logo" src="./images/logo.svg" alt="logo" />
+          <img
+            class="hamburger active"
+            src="./images/icon-hamburger.svg"
+            alt="open menu"
+          />
+          <img
+            class="close hidden"
+            src="./images/icon-close.svg"
+            alt="close menu"
+          />
+        </div>
+
+        <ul class="nav__list hidden" id="nav-menu">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+      <div class="header__text-cont">
+        <div class="header__text">Immersive experiences that deliver</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="interactive">
+        <img
+          class="interactive__img"
+          src="./images/mobile/image-interactive.jpg"
+          alt="interactive"
+        />
+        <div class="interactive__text">
+          <h1 class="interactive__header">The leader in interactive VR</h1>
+          <p class="interactive__about">
+            Founded in 2011, Loopstudios has been producing world-class virtual
+            reality projects for some of the best companies around the globe.
+            Our award-winning creations have transformed businesses through
+            digital experiences that bind to their brand.
+          </p>
+        </div>
+      </section>
+
+      <section class="creations">
+        <div class="creations__header">
+          <h2 class="creations__header-text">Our creations</h2>
+          <button class="creations__btn hidden">See all</button>
+        </div>
+        <div class="creations__cont">
+          <div class="creations__item earth">
+            <span class="creations__text">Deep earth</span>
+          </div>
+          <div class="creations__item night">
+            <span class="creations__text">Night arcade</span>
+          </div>
+          <div class="creations__item soccer">
+            <span class="creations__text">Soccer team VR</span>
+          </div>
+          <div class="creations__item grid">
+            <span class="creations__text">The grid</span>
+          </div>
+          <div class="creations__item above">
+            <span class="creations__text">From up above VR</span>
+          </div>
+          <div class="creations__item borealis">
+            <span class="creations__text">Pocket borealis</span>
+          </div>
+          <div class="creations__item curiosity">
+            <span class="creations__text">The curiosity</span>
+          </div>
+          <div class="creations__item fisheye">
+            <span class="creations__text">Make it fisheye</span>
+          </div>
+        </div>
+        <button class="creations__btn active">See all</button>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer__left">
+        <img class="logo" src="./images/logo.svg" alt="logo" />
+        <ul class="contact-list">
+          <li>About</li>
+          <li>Careers</li>
+          <li>Events</li>
+          <li>Products</li>
+          <li>Support</li>
+        </ul>
+      </div>
+      <div class="footer__right">
+        <div class="footer-img-cont">
+          <img src="./images/icon-facebook.svg" alt="icon-facebook" />
+          <img src="./images/icon-twitter.svg" alt="icon-twitter" />
+          <img src="./images/icon-pinterest.svg" alt="icon-pinterest" />
+          <img src="./images/icon-instagram.svg" alt="icon-instagram" />
+        </div>
+        <p class="footer-ltd">© 2021 Loopstudios. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

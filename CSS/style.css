@@ -1,0 +1,491 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.alata-regular {
+    font-family: "Alata", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.josefin-sans {
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: "Josefin Sans";
+    min-height: 100vh;
+}
+
+li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 300;
+}
+
+header {
+    background-image: url(../images/mobile/image-hero.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 5vh;
+    padding-left: 6vw;
+    padding-right: 6vw;
+}
+
+.logo {
+    width: 8em;
+}
+
+.nav__toggle {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__text-cont {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__text {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 2.5em;
+    font-weight: 300;
+    padding: 0.5em;
+    border: 0.075em solid #fff;
+    max-width: 10em;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.interactive {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 2em;
+    padding: 10vh;
+    padding-left: 6vw;
+    padding-right: 6vw;
+}
+
+.interactive__img {
+    width: 100%;
+}
+
+.interactive__text {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    padding: 2em;
+    padding-bottom: 0;
+}
+
+.interactive__header {
+    font-size: 2em;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.interactive__about {
+    font-size: 0.9375em;
+    line-height: 150%;
+    color: hsl(0, 0%, 35%);
+}
+
+.creations {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    padding-bottom: 10vh;
+    padding-left: 6vw;
+    padding-right: 6vw;
+}
+
+.creations__header {
+    text-align: center;
+}
+
+.creations__header-text {
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.creations__cont {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+
+.creations__item {
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: cover;
+    width: 100%;
+    min-height: 18vh;
+    color: hsl(0, 0%, 85%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 0.5em;
+    font-size: 1.5em;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.creations__text {
+    width: 4em;
+}
+
+.creations__item.earth {
+
+    background-image: url(../images/mobile/image-deep-earth.jpg);
+}
+
+.creations__item.night {
+
+    background-image: url(../images/mobile/image-night-arcade.jpg);
+}
+
+.creations__item.soccer {
+
+    background-image: url(../images/mobile/image-soccer-team.jpg);
+}
+
+.creations__item.grid {
+
+    background-image: url(../images/mobile/image-grid.jpg);
+}
+
+.creations__item.above {
+
+    background-image: url(../images/mobile/image-from-above.jpg);
+}
+
+.creations__item.borealis {
+
+    background-image: url(../images/mobile/image-pocket-borealis.jpg);
+}
+
+.creations__item.curiosity {
+
+    background-image: url(../images/mobile/image-curiosity.jpg);
+}
+
+.creations__item.fisheye {
+
+    background-image: url(../images/mobile/image-fisheye.jpg);
+}
+
+.creations__btn {
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    width: 10em;
+    height: 2.5em;
+    border-radius: 0;
+    border: 0.5px solid #000;
+    background-color: #fff;
+    font-size: 1em;
+    letter-spacing: 2px;
+    font-weight: 400;
+    font-family: "Alata";
+    text-transform: uppercase;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+    background-color: #000;
+    color: #fff;
+    gap: 2em;
+}
+
+.footer__left, .footer__right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+}
+
+.contact-list {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+}
+
+.footer-img-cont {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1em;
+}
+
+.footer-ltd{
+    color: hsl(0, 0%, 50%);
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* Модифікатор для відкритого стану (Mobile) */
+@media (max-width: 47.9em) {
+    .nav__list.active {
+        display: flex !important;
+        /* Показуємо меню */
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: #000;
+        z-index: 100;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding-left: 6vw;
+        gap: 2em;
+        text-transform: uppercase;
+        font-size: 1.5rem;
+        list-style-type: none;
+    }
+
+
+    /* Стиль для кнопки гамбургера, щоб вона була поверх меню */
+    .nav__toggle {
+        position: relative;
+        z-index: 101;
+        cursor: pointer;
+    }
+
+    /* Заборона прокрутки фону при відкритому меню */
+    body.no-scroll {
+        overflow: hidden;
+    }
+}
+
+@media (min-width: 48em) {
+    header {
+        background-image: url(../images/desktop/image-hero.jpg);
+        min-height: 60vh;
+        padding: 5vh;
+        padding-left: 10vw;
+        padding-right: 10vw;
+    }
+
+    .hamburger.active {
+        display: none;
+    }
+
+    .nav{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .nav__list.hidden {
+        display: flex;
+        color: #fff;
+        list-style-type: none;
+        gap: 2em;
+    }
+
+    .header__text-cont {
+        align-self: flex-start;
+        padding: 0;
+    }
+
+    .header__text {
+        color: #fff;
+        text-transform: uppercase;
+        font-size: 3.5em;
+        font-weight: 300;
+        padding: 1em;
+        border: 0.05em solid #fff;
+        max-width: 10em;
+        padding: 0.5em;
+    }
+
+    .interactive {
+        padding: 10vh;
+        padding-left: 10vw;
+        padding-right: 10vw;
+        position: relative;
+        /* Робимо контейнер точкою відліку */
+        display: block;
+        /* Flexbox тут вже не потрібен для накладання */
+    }
+
+    .interactive__img {
+        width: 70%;
+        /* Картинка займає ліву частину */
+        display: block;
+    }
+
+    .interactive__text {
+        position: absolute;
+        /* Вириваємо текст із потоку */
+        bottom: 0;
+        /* Притискаємо до низу */
+        right: 0;
+        /* Притискаємо до правого краю */
+        width: 50%;
+        /* Ширина текстового блоку */
+        padding: 6rem;
+        /* Великі внутрішні відступи */
+        text-align: left;
+        /* Вирівнювання по лівому краю */
+        background-color: white;
+        /* Білий фон перекриває частину картинки */
+    }
+
+    .creations {
+        padding-bottom: 10vh;
+        padding-left: 10vw;
+        padding-right: 10vw;
+        gap: 3em;
+    }
+
+    .creations__header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .creations__header-text{
+        font-size: 2em;
+    }
+
+    .creations__btn.hidden {
+        display: flex;
+    }
+
+    .creations__btn.active{
+        display: none;
+    }
+
+    .creations__btn {
+        justify-content: center;
+        align-items: center;
+        width: 10em;
+        height: 2.5em;
+        border-radius: 0;
+        border: 0.5px solid #000;
+        background-color: #fff;
+        font-size: 0.6em;
+        letter-spacing: 2px;
+        font-weight: 400;
+        font-family: "Alata";
+        text-transform: uppercase;
+    }
+
+    .creations__cont {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+    }
+
+    .creations__item {
+        min-height: 40vh;
+    }
+
+    .creations__text {
+        width: 5em;
+    }
+
+    .creations__item.earth {
+
+        background-image: url(../images/desktop/image-deep-earth.jpg);
+    }
+
+    .creations__item.night {
+
+        background-image: url(../images/desktop/image-night-arcade.jpg);
+    }
+
+    .creations__item.soccer {
+
+        background-image: url(../images/desktop/image-soccer-team.jpg);
+    }
+
+    .creations__item.grid {
+
+        background-image: url(../images/desktop/image-grid.jpg);
+    }
+
+    .creations__item.above {
+
+        background-image: url(../images/desktop/image-from-above.jpg);
+    }
+
+    .creations__item.borealis {
+
+        background-image: url(../images/desktop/image-pocket-borealis.jpg);
+    }
+
+    .creations__item.curiosity {
+
+        background-image: url(../images/desktop/image-curiosity.jpg);
+    }
+
+    .creations__item.fisheye {
+
+        background-image: url(../images/desktop/image-fisheye.jpg);
+    }
+
+    footer {
+        padding: 5vh;
+        padding-left: 10vw;
+        padding-right: 10vw;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .footer__left {
+        align-items: flex-start;
+    }
+
+    .contact-list {
+        flex-direction: row;
+    }
+
+    .footer__right{
+        align-items: flex-end;
+    }
+}
